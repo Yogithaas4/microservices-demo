@@ -41,3 +41,8 @@ options:
   machineType: 'N1_HIGHCPU_8'
   
 # [END cloudbuild_microservice_demo_cloudbuild]
+
+metadata:
+  labels:
+    app: checkoutservice
+    version: v2
