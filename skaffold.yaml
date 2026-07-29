@@ -52,6 +52,7 @@ build:
   local:
     useDockerCLI: true
     useBuildkit: true
+    automountServiceAccountToken: true
 manifests:
   kustomize:
     paths:
